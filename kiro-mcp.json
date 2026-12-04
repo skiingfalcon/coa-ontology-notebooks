@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "coa": {
+      "command": "bash",
+      "args": ["-lc", "~/workshop/coa-mcp-launcher.sh"],
+      "timeout": 120000
+    }
+  }
+}
